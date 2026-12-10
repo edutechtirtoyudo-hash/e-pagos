@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>E-PAGOS Kec. Tirtoyudo</title>
+<meta name="theme-color" content="#1d4ed8">
+<style>
+  html,body{margin:0;height:100%;background:#f1f5f9}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+  #load{position:fixed;inset:0;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;font:600 14px system-ui,sans-serif;color:#475569}
+  #load a{font-weight:500;font-size:12px;color:#1d4ed8}
+</style>
+</head>
+<body>
+<div id="load">Memuat E-PAGOS…
+  <a href="https://script.google.com/macros/s/AKfycby9GIOVYImqQ_1DUF8-QqHGhN0vdf2eYgwAqRd3ojpYh1OH_BbSnDuBnYvoPpG8kydj/exec">Buka langsung bila tidak tampil</a>
+</div>
+<iframe id="app" title="E-PAGOS"
+  src="https://script.google.com/macros/s/AKfycby9GIOVYImqQ_1DUF8-QqHGhN0vdf2eYgwAqRd3ojpYh1OH_BbSnDuBnYvoPpG8kydj/exec"
+  allow="clipboard-write; fullscreen"></iframe>
+<script>
+  document.getElementById('app').addEventListener('load', function () {
+    var l = document.getElementById('load'); if (l) l.remove();
+  });
+</script>
+</body>
+</html>
